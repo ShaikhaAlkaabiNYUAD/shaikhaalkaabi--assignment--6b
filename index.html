@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scroll Story</title>
+
+<!-- AOS library -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#111;
+  color:white;
+  text-align:center;
+}
+
+/* full window sections */
+section{
+  width:100vw;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+}
+
+/* alternating background */
+section:nth-child(odd){
+  background:#1a1a1a;
+}
+
+h1{
+  margin-bottom:14px;
+  font-size:40px;
+}
+
+p{
+  max-width:650px;
+  margin-bottom:22px;
+  line-height:1.6;
+  color:rgba(255,255,255,0.8);
+  font-size:16px;
+}
+
+/* image style */
+.panel{
+  width:80vw;
+  max-width:900px;
+  border-radius:12px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<section>
+  <h1 data-aos="fade-up" data-aos-duration="1000">The Beginning</h1>
+
+  <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+    Scroll down to flip through the panels of the short storybook.
+  </p>
+</section>
+
+<!-- PANEL 1 -->
+<section>
+  <h1 data-aos="fade-up" data-aos-duration="800">Panel 1</h1>
+
+  <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+    The boy sits alone in the desert, waiting for something to change.
+  </p>
+
+  <img src="Panel4.PNG"
+       class="panel"
+       alt="Panel 1"
+       data-aos="flip-left"
+       data-aos-duration="1000">
+</section>
+
+<!-- PANEL 2 -->
+<section>
+  <h1 data-aos="fade-up" data-aos-duration="800">Panel 2</h1>
+
+  <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+    A small camel appears, and suddenly he is no longer alone.
+  </p>
+
+  <img src="panel5.PNG"
+       class="panel"
+       alt="Panel 2"
+       data-aos="flip-left"
+       data-aos-duration="1000">
+</section>
+
+<!-- PANEL 3 -->
+<section>
+  <h1 data-aos="fade-up" data-aos-duration="800">Panel 3</h1>
+
+  <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+    Together they sit by the water, watching the stars above the city as the story of their friendship begins!
+  </p>
+
+  <img src="panel6.PNG"
+       class="panel"
+       alt="Panel 3"
+       data-aos="flip-left"
+       data-aos-duration="1000">
+</section>
+
+<!-- END -->
+<section>
+  <h1 data-aos="fade-up" data-aos-duration="1000">The End</h1>
+
+  <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+    That’s the end of the short flipbook story.
+  </p>
+</section>
+
+<!-- AOS script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+AOS.init({
+  once: false,   // animation repeats when you scroll back
+  mirror: true,  // allows animation when scrolling upward
+  offset: 120
+});
+</script>
+
+</body>
+</html>
